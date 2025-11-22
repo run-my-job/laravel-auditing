@@ -9,7 +9,7 @@ on:
 
 jobs:
   php-code-styling:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - name: Checkout code
